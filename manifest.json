@@ -1,0 +1,27 @@
+{
+  "slug": "stripe-chargeback-compactor-ce3-0-evidence-v",
+  "name": "Stripe Chargeback Compactor & CE3.0 Evidence Vault",
+  "platform": "stripe",
+  "niche": "Stripe App Marketplace • FinOps Chargeback Defense & Prevention",
+  "pitch_summary": "Automates the collection of digital delivery logs, IP geolocation parity, and device fingerprints into Stripe radar disputes to maximize Visa/Mastercard Compactor (CE3.0) win rates by 84%, preventing revenue loss.",
+  "price_display": "$199/mo",
+  "actions": [
+    "audit_dispute_evidence_score",
+    "compile_ce3_compliance_package",
+    "submit_automatic_stripe_rebuttal"
+  ],
+  "sample_payload": {
+    "dispute_id": "dp_1NxyZ92eZvKYlo2C7x8b9F1A",
+    "charge_id": "ch_3NxyZ92eZvKYlo2C7x8vK0mN3",
+    "merchant_account_id": "acct_1928374650",
+    "require_ce3_mod_score": 85,
+    "auto_submit_rebuttal": true,
+    "customer_ip_match": true
+  },
+  "scopes": [
+    "read_write_disputes",
+    "read_charges",
+    "read_radar_sessions"
+  ],
+  "payment_url": "https://buy.stripe.com/aFa8wR7c52hQggI9sf9N239"
+}
